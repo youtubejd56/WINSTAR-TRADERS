@@ -164,7 +164,7 @@ export default function Footer({
             {BUSINESS_INFO.proprietor}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
-            <a href="https://vinayak-portfolio-f8ox.onrender.com"><p className='hover:text-amber-200'>Deveploer by: Vinayak nv</p></a>
+            <a href="https://vinayak-portfolio-f8ox.onrender.com"><p className='hover:text-amber-200'>Developed by: Vinayak nv</p></a>
           </div>
         </div>
       </div>
