@@ -1,0 +1,22 @@
+{
+  "name": "Winstar Traders — Wholesalers & Suppliers",
+  "short_name": "Winstar Traders",
+  "description": "Wholesalers & Suppliers of Umbrellas, Bags, Gift Items, Stationary & Mobile Accessories in Kanakkary, Kottayam, Kerala.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040712",
+  "theme_color": "#040712",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
